@@ -1,0 +1,38 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" rx="32" fill="#F7F2E8"/>
+  <rect x="40" y="40" width="1120" height="620" rx="28" fill="#FFFDF8" stroke="#E8DFC9" stroke-width="2"/>
+  <text x="80" y="110" fill="#183153" font-size="38" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">平均收益与超额收益</text>
+  <text x="80" y="148" fill="#6B7280" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">平均收益：跟上自己的基准；超额收益：在相近风险下长期跑赢基准</text>
+
+  <rect x="80" y="182" width="1040" height="70" rx="18" fill="#FFF3D9" stroke="#F1D18A"/>
+  <text x="112" y="227" fill="#8B5E00" font-size="28" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">超额收益 = 实际收益 - 业绩基准收益</text>
+
+  <rect x="80" y="286" width="490" height="300" rx="22" fill="#F9FBFF" stroke="#D5E1F3"/>
+  <text x="110" y="334" fill="#183153" font-size="28" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">拿到平均收益</text>
+  <text x="110" y="366" fill="#667085" font-size="19" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">长期结果大致跟随宽基指数或你的组合基准</text>
+  <line x1="132" y1="525" x2="520" y2="525" stroke="#C9D2E0" stroke-width="3"/>
+  <line x1="132" y1="525" x2="132" y2="396" stroke="#C9D2E0" stroke-width="3"/>
+  <polyline points="145,503 200,486 258,492 320,450 380,438 445,405 505,385" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="145,508 200,488 258,489 320,448 380,440 445,408 505,390" stroke="#D97706" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="505" cy="390" r="9" fill="#D97706"/>
+  <text x="386" y="560" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">时间</text>
+  <text x="92" y="410" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">收益</text>
+  <rect x="342" y="444" width="136" height="34" rx="17" fill="#FFF7ED"/>
+  <text x="358" y="467" fill="#B45309" font-size="16" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">跟上市场长期增长</text>
+
+  <rect x="630" y="286" width="490" height="300" rx="22" fill="#FFFBF3" stroke="#F2DEC2"/>
+  <text x="660" y="334" fill="#183153" font-size="28" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">追求超额收益</text>
+  <text x="660" y="366" fill="#667085" font-size="19" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">结果不是只赚钱，而是长期跑赢你选定的基准</text>
+  <line x1="682" y1="525" x2="1070" y2="525" stroke="#D8D0C0" stroke-width="3"/>
+  <line x1="682" y1="525" x2="682" y2="396" stroke="#D8D0C0" stroke-width="3"/>
+  <polyline points="695,505 750,494 808,486 870,458 930,448 995,430 1055,412" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="695,500 750,480 808,468 870,424 930,405 995,372 1055,332" stroke="#0F766E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1055" cy="332" r="9" fill="#0F766E"/>
+  <line x1="995" y1="430" x2="995" y2="372" stroke="#EAB308" stroke-width="4" stroke-dasharray="8 8"/>
+  <rect x="898" y="450" width="156" height="34" rx="17" fill="#ECFDF5"/>
+  <text x="917" y="473" fill="#0F766E" font-size="16" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">高出的那一段才算超额</text>
+  <text x="936" y="560" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">时间</text>
+  <text x="642" y="410" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">收益</text>
+
+  <text x="82" y="628" fill="#6B7280" font-size="18" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">关键点：先定义基准，再谈自己是否真正跑赢。</text>
+</svg>
