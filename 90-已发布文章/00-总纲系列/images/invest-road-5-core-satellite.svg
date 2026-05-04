@@ -1,0 +1,26 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="640" rx="32" fill="#F5F7FB"/>
+  <rect x="40" y="40" width="1120" height="560" rx="28" fill="#FFFFFF" stroke="#D9E1EF" stroke-width="2"/>
+  <text x="80" y="108" fill="#183153" font-size="38" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">先求平均收益，再谈超额收益</text>
+  <text x="80" y="146" fill="#667085" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">更适合普通投资者的方式，是用核心仓位打底，用小仓位做认知表达</text>
+
+  <circle cx="300" cy="355" r="145" fill="#E7EEF9"/>
+  <path d="M300 355L300 210A145 145 0 1 1 161.93 400.82Z" fill="#183153"/>
+  <path d="M300 355L161.93 400.82A145 145 0 0 1 300 210Z" fill="#D97706"/>
+  <circle cx="300" cy="355" r="82" fill="#FFFFFF"/>
+  <text x="245" y="350" fill="#183153" font-size="36" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">80 / 20</text>
+  <text x="266" y="384" fill="#64748B" font-size="18" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">仓位参考</text>
+
+  <rect x="520" y="220" width="560" height="140" rx="24" fill="#183153"/>
+  <text x="560" y="272" fill="#FFFFFF" font-size="30" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">80% 核心仓位</text>
+  <text x="560" y="314" fill="#DCE7F5" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">目标：先稳定拿到平均收益</text>
+  <text x="560" y="346" fill="#DCE7F5" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">可放：宽基指数 + 债券 / 现金 / 黄金等配置</text>
+
+  <rect x="520" y="388" width="560" height="140" rx="24" fill="#FFF4E8" stroke="#F4D4A6"/>
+  <text x="560" y="440" fill="#B45309" font-size="30" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">20% 探索仓位</text>
+  <text x="560" y="482" fill="#7C5A2A" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">目标：在能力圈内尝试争取超额收益</text>
+  <text x="560" y="514" fill="#7C5A2A" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">可放：自己真正看得懂的行业、个股或主题</text>
+
+  <rect x="110" y="520" width="250" height="44" rx="22" fill="#EDF3FF"/>
+  <text x="145" y="549" fill="#183153" font-size="18" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">底牌先稳住，再慢慢加难度</text>
+</svg>

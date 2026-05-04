@@ -1,0 +1,50 @@
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="560" rx="32" fill="#EEF5F1"/>
+  <rect x="40" y="40" width="1120" height="480" rx="28" fill="#FBFEFC" stroke="#D7E8DD" stroke-width="2"/>
+  <text x="80" y="108" fill="#183153" font-size="38" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">普通人获取平均收益的路径</text>
+  <text x="80" y="146" fill="#667085" font-size="21" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">不是靠猜底和追热点，而是靠一套可长期执行的流程</text>
+
+  <rect x="82" y="210" width="175" height="168" rx="24" fill="#EAF2FF" stroke="#CAD8F7"/>
+  <text x="114" y="270" fill="#183153" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">低成本</text>
+  <text x="102" y="306" fill="#183153" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">宽基指数</text>
+  <text x="104" y="340" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">先承认自己</text>
+  <text x="104" y="366" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">很难稳定选中</text>
+  <text x="104" y="392" fill="#64748B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">长期赢家</text>
+
+  <path d="M258 294H312" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M302 282L322 294L302 306" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="326" y="210" width="175" height="168" rx="24" fill="#FFF5E8" stroke="#F5D9B0"/>
+  <text x="374" y="270" fill="#8B5E00" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">定投 /</text>
+  <text x="360" y="306" fill="#8B5E00" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">分批买入</text>
+  <text x="348" y="340" fill="#7C6A46" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">降低择时压力</text>
+  <text x="348" y="366" fill="#7C6A46" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">减少情绪化操作</text>
+
+  <path d="M502 294H556" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M546 282L566 294L546 306" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="570" y="210" width="175" height="168" rx="24" fill="#EEF8F1" stroke="#C9E7D0"/>
+  <text x="618" y="270" fill="#166534" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">资产</text>
+  <text x="604" y="306" fill="#166534" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">配置</text>
+  <text x="592" y="340" fill="#4B6355" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">股票、债券、</text>
+  <text x="592" y="366" fill="#4B6355" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">现金、黄金搭配</text>
+
+  <path d="M746 294H800" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M790 282L810 294L790 306" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="814" y="210" width="175" height="168" rx="24" fill="#F7F1FF" stroke="#DFD1F7"/>
+  <text x="850" y="270" fill="#5B3F9B" font-size="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">再平衡</text>
+  <text x="836" y="340" fill="#6B5A8B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">涨多了卖一点</text>
+  <text x="836" y="366" fill="#6B5A8B" font-size="17" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">跌多了买一点</text>
+
+  <path d="M990 294H1044" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1034 282L1054 294L1034 306" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1058" y="210" width="62" height="168" rx="24" fill="#183153"/>
+  <text x="1076" y="268" fill="#FFFFFF" font-size="25" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">平</text>
+  <text x="1076" y="304" fill="#FFFFFF" font-size="25" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">均</text>
+  <text x="1076" y="340" fill="#FFFFFF" font-size="25" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">收</text>
+  <text x="1076" y="376" fill="#FFFFFF" font-size="25" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-weight="700">益</text>
+
+  <text x="82" y="452" fill="#64748B" font-size="19" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">核心不是“更努力操作”，而是“更少做错”。</text>
+</svg>
